@@ -6,12 +6,23 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "login": "npx tsx lib/login-cli.ts",
+    "login:headless": "npx tsx lib/login-cli.ts --headless",
+    "logout": "npx tsx lib/login-cli.ts --logout"
   },
   "dependencies": {
+    "@types/react-syntax-highlighter": "^15.5.13",
+    "autoprefixer": "^10.4.27",
+    "fs": "^0.0.1-security",
+    "lucide-react": "^0.577.0",
     "next": "16.2.0",
+    "postcss": "^8.5.8",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "react-markdown": "^10.1.0",
+    "react-syntax-highlighter": "^16.1.1",
+    "remark-gfm": "^4.0.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
